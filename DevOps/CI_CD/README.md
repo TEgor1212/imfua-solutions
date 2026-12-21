@@ -9,7 +9,7 @@
 
 | № | Решение (1 клик) | Репозиторий / условие | Run / Actions | Статус |
 |---:|---|---|---|---|
-| 1 | [CI — Первый Pipeline](https://github.com/TEgor1212/my-first-cicd) | [my-first-cicd](https://github.com/TEgor1212/my-first-cicd) · [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/hello.md) | [run](https://github.com/TEgor1212/my-first-cicd/actions/runs/50560264082) | success |
+| 1 | [CI — Первый Pipeline](https://github.com/TEgor1212/my-first-cicd) | [my-first-cicd](https://github.com/TEgor1212/my-first-cicd) · [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/hello.md) | [run](https://github.com/TEgor1212/my-first-cicd/actions/runs/44811058407) | success |
 | 2 | [CI — Пайплайн для Python](https://github.com/TEgor1212/cicd-python-app) | [cicd-python-app](https://github.com/TEgor1212/cicd-python-app) · [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/Python.md) | [run](https://github.com/TEgor1212/cicd-python-app/actions/runs/50578554828) | success |
 | 3 | [CI — Node.js / TypeScript – REST API с тестами](https://github.com/TEgor1212/cicd-node-app) | [cicd-node-app](https://github.com/TEgor1212/cicd-node-app) · [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/NodeJS.md) | [run](https://github.com/TEgor1212/cicd-node-app/actions/runs/50578324879) | success |
 | 4 | [CI — Go](https://github.com/TEgor1212/cicd-go-app) | [cicd-go-app](https://github.com/TEgor1212/cicd-go-app) · [условие](https://github.com/rurewa/imfua/blob/main/content/DevOps/CI_CD/Pipelines/Go.md) | [run](https://github.com/TEgor1212/cicd-go-app/actions/runs/50578377207) | success |
