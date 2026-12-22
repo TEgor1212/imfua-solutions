@@ -1,6 +1,6 @@
 # Dockerfile: PostgreSQL + Admin UI (самостоятельное задание)
 
-- [⬅️ Назад к Dockerfile](../README.md) · [К корню репозитория](../../README.md)
+- [⬅️ Назад к Dockerfile](../README.md) · [Быстрая навигация](../../../README.md)
 
 
 - Собран собственный образ PostgreSQL с `init.sql` (инициализация через `/docker-entrypoint-initdb.d/`).
