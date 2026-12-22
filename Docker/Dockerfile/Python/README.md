@@ -13,3 +13,8 @@
 - `app.py`
 - `commands.sh`
 - [`execution.log`](execution.log)
+
+## 📸 Скриншот результата
+
+![Скриншот результата — Python](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/Python/execution.log`).

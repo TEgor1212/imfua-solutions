@@ -13,3 +13,8 @@
 - `commands.sh`
 - [`execution.log`](execution.log)
 - `hello.cpp`
+
+## 📸 Скриншот результата
+
+![Скриншот результата — cpp](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/cpp/execution.log`).

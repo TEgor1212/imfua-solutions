@@ -12,3 +12,8 @@
 - `commands.sh`
 - `docker-compose.yml`
 - [`execution.log`](execution.log)
+
+## 📸 Скриншот результата
+
+![Скриншот результата — PostgresSQL](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/DockerCompose/PostgresSQL/execution.log`).

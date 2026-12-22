@@ -12,3 +12,8 @@
 - `commands.sh`
 - `compose.yaml`
 - [`execution.log`](execution.log)
+
+## 📸 Скриншот результата
+
+![Скриншот результата — PostgreSQL_pgAdmin](evidence/screenshot.png)
+> Реальный снимок сервиса в браузере (http://127.0.0.1:18113/).

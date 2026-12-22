@@ -14,3 +14,8 @@
 - `commands.sh`
 - [`execution.log`](execution.log)
 - `main.cpp`
+
+## 📸 Скриншот результата
+
+![Скриншот результата — ftxui_wow](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/ftxui_wow/execution.log`).

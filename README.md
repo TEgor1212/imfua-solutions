@@ -24,6 +24,11 @@
 
 > В каждом разделе первый столбец таблицы ведёт **сразу в решение** (папку/репозиторий). Рядом есть ссылка на условие и лог/run.
 
+## 📸 Скриншоты выполнения
+
+Реальные снимки (браузер/терминал) лежат в `evidence/` каждого задания:
+[ImageLibrary](Docker/ImageLibrary/README.md) · [Dockerfile](Docker/Dockerfile/README.md) · [Compose](Docker/DockerCompose/README.md) · [Базы данных](Basics_database_design/README.md) · [CI/CD](DevOps/CI_CD/README.md)
+
 ## Структура репозитория
 
 ```text

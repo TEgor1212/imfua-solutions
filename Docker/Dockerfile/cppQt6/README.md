@@ -17,3 +17,8 @@
 - `commands.sh`
 - [`execution.log`](execution.log)
 - `main.cpp`
+
+## 📸 Скриншот результата
+
+![Скриншот результата — cppQt6](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/cppQt6/execution.log`).

@@ -13,3 +13,8 @@
 - `commands.sh`
 - [`execution.log`](execution.log)
 - `main.rs`
+
+## 📸 Скриншот результата
+
+![Скриншот результата — Rust](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/Rust/execution.log`).

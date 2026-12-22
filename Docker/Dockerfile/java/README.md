@@ -13,3 +13,8 @@
 - `commands.sh`
 - [`execution.log`](execution.log)
 - `pom.xml`
+
+## 📸 Скриншот результата
+
+![Скриншот результата — java](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/java/execution.log`).

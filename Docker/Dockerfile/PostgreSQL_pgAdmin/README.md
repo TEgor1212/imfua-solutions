@@ -7,3 +7,8 @@
 - Поднят контейнер БД + соответствующий web-интерфейс в одной docker-сети.
 - Проверка: SQL-запрос к таблице и HTTP-проверка UI (`curl`).
 - Ограничение: headless WSL, проверка через CLI/логи.
+
+## 📸 Скриншот результата
+
+![Скриншот результата — PostgreSQL_pgAdmin](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/PostgreSQL_pgAdmin/execution.log`).

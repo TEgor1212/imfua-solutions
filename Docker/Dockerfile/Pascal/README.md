@@ -13,3 +13,8 @@
 - `commands.sh`
 - [`execution.log`](execution.log)
 - `hello.pas`
+
+## 📸 Скриншот результата
+
+![Скриншот результата — Pascal](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/Pascal/execution.log`).

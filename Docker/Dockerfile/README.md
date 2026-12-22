@@ -35,3 +35,27 @@
 
 ## Примечание
 - GUI-приложения (Qt/FLTK) в headless WSL: сборка выполнена, запуск без X11/GUI зафиксирован в логах.
+
+## 📸 Скриншоты (Dockerfile)
+
+- [Flask_Python_Mini (браузер)](Flask_Python_Mini/evidence/screenshot.png)
+- [Node_js (браузер)](Node_js/evidence/screenshot.png)
+- [Pascal (терминал)](Pascal/evidence/screenshot.png)
+- [PostgreSQL_Adminer (терминал)](PostgreSQL_Adminer/evidence/screenshot.png)
+- [PostgreSQL_CloudBeaver (терминал)](PostgreSQL_CloudBeaver/evidence/screenshot.png)
+- [PostgreSQL_pgAdmin (терминал)](PostgreSQL_pgAdmin/evidence/screenshot.png)
+- [Python (терминал)](Python/evidence/screenshot.png)
+- [Ruby (терминал)](Ruby/evidence/screenshot.png)
+- [Rust (терминал)](Rust/evidence/screenshot.png)
+- [TypeScript (терминал)](TypeScript/evidence/screenshot.png)
+- [cpp (терминал)](cpp/evidence/screenshot.png)
+- [cppQt5 (терминал)](cppQt5/evidence/screenshot.png)
+- [cppQt6 (терминал)](cppQt6/evidence/screenshot.png)
+- [cpp_fltk (терминал)](cpp_fltk/evidence/screenshot.png)
+- [dotNet (терминал)](dotNet/evidence/screenshot.png)
+- [ftxui (терминал)](ftxui/evidence/screenshot.png)
+- [ftxui_wow (терминал)](ftxui_wow/evidence/screenshot.png)
+- [hello-world (терминал)](hello-world/evidence/screenshot.png)
+- [java (терминал)](java/evidence/screenshot.png)
+- [my-site (браузер)](my-site/evidence/screenshot.png)
+- [php (терминал)](php/evidence/screenshot.png)

@@ -15,3 +15,8 @@
 - [`execution.log`](execution.log)
 - `package.json`
 - `tsconfig.json`
+
+## 📸 Скриншот результата
+
+![Скриншот результата — TypeScript](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/TypeScript/execution.log`).

@@ -10,3 +10,8 @@
 
 ## Файлы
 - `run.sh`, `execution.log`, `dump.sql`, `my_actions.log`, `my.cnf`.
+
+## 📸 Скриншот результата
+
+![Скриншот результата — ORDER_BY_GROUP_BY](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Basics_database_design/ORDER_BY_GROUP_BY/execution.log`).

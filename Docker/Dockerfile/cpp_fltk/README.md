@@ -17,3 +17,8 @@
 - `commands.sh`
 - [`execution.log`](execution.log)
 - `main.cpp`
+
+## 📸 Скриншот результата
+
+![Скриншот результата — cpp_fltk](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/cpp_fltk/execution.log`).

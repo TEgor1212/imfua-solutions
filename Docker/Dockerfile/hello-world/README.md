@@ -10,3 +10,8 @@
 
 ## Команды
 См. `commands.sh` / [`execution.log`](execution.log).
+
+## 📸 Скриншот результата
+
+![Скриншот результата — hello-world](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/hello-world/execution.log`).

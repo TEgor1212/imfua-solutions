@@ -10,3 +10,8 @@
 
 ## Файлы
 - `run.sh`, `execution.log`, `dump.sql`, `my_actions.log`, `my.cnf`.
+
+## 📸 Скриншот результата
+
+![Скриншот результата — Index_JOIN](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Basics_database_design/Index_JOIN/execution.log`).

@@ -15,3 +15,8 @@
 - `execution.log` — вывод выполнения.
 - `dump.sql` — дамп БД после нормализации.
 - `my_actions.log` — хвост general log (действия).
+
+## 📸 Скриншот результата
+
+![Скриншот результата — Normalization_1](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Basics_database_design/Normalization_1/execution.log`).

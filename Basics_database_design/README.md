@@ -30,3 +30,21 @@
 
 ## Примечание
 - Все задания выполнялись в Docker-контейнере `mysql:8.0` (headless WSL). В каждой папке: `run.sh`, `execution.log`, при необходимости `dump*.sql` и `my_actions.log`.
+
+## 📸 Скриншоты (Базы данных)
+
+- [Aliases (терминал)](Aliases/evidence/screenshot.png)
+- [Begin_MySQL_1 (терминал)](Begin_MySQL_1/evidence/screenshot.png)
+- [Begin_MySQL_2 (терминал)](Begin_MySQL_2/evidence/screenshot.png)
+- [FULLTEXT (терминал)](FULLTEXT/evidence/screenshot.png)
+- [Index (терминал)](Index/evidence/screenshot.png)
+- [Index_JOIN (терминал)](Index_JOIN/evidence/screenshot.png)
+- [Lesson_1 (терминал)](Lesson_1/evidence/screenshot.png)
+- [Normalization_1 (терминал)](Normalization_1/evidence/screenshot.png)
+- [Normalization_2 (терминал)](Normalization_2/evidence/screenshot.png)
+- [Normalization_3 (терминал)](Normalization_3/evidence/screenshot.png)
+- [Normalization_4 (терминал)](Normalization_4/evidence/screenshot.png)
+- [Normalization_5 (терминал)](Normalization_5/evidence/screenshot.png)
+- [ORDER_BY_GROUP_BY (терминал)](ORDER_BY_GROUP_BY/evidence/screenshot.png)
+- [Products (терминал)](Products/evidence/screenshot.png)
+- [VIEW_MySQL (терминал)](VIEW_MySQL/evidence/screenshot.png)

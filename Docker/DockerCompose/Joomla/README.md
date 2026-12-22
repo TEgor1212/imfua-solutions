@@ -12,3 +12,8 @@
 - `commands.sh`
 - `compose.yaml`
 - [`execution.log`](execution.log)
+
+## 📸 Скриншот результата
+
+![Скриншот результата — Joomla](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/DockerCompose/Joomla/execution.log`).

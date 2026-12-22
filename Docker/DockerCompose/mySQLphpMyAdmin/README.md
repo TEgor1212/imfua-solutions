@@ -12,3 +12,8 @@
 - `commands.sh`
 - `compose.yaml`
 - [`execution.log`](execution.log)
+
+## 📸 Скриншот результата
+
+![Скриншот результата — mySQLphpMyAdmin](evidence/screenshot.png)
+> Реальный снимок сервиса в браузере (http://127.0.0.1:18112/).

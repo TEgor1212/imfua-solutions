@@ -11,3 +11,8 @@
 ## Файлы
 - `commands.sh`
 - [`execution.log`](execution.log)
+
+## 📸 Скриншот результата
+
+![Скриншот результата — Homehub](evidence/screenshot.png)
+> Реальный снимок сервиса в браузере (http://127.0.0.1:18114/).

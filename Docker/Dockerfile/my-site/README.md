@@ -13,3 +13,8 @@
 - `commands.sh`
 - [`execution.log`](execution.log)
 - `index.html`
+
+## 📸 Скриншот результата
+
+![Скриншот результата — my-site](evidence/screenshot.png)
+> Реальный снимок сервиса в браузере (http://127.0.0.1:18108/).

@@ -34,3 +34,12 @@
 - Все 19 пунктов списка преподавателя оформлены для аккаунта `TEgor1212`: у каждого есть репозиторий-решение и прямая ссылка на реальный Actions run (для релизных — также release, для Pages — опубликованный сайт).
 - Примечание: создание части репозиториев временно блокировалось secondary rate limit GitHub; после снятия лимита репозитории были созданы/запушены, workflows успешно выполнены.
 - GitHub Pages-задания 18–19 выполнены: сайты задеплоены и доступны по ссылкам в таблице.
+
+## 📸 Скриншоты (GitHub Actions / Releases / Pages)
+
+- [Pages: Static site](evidence/pages-static.png)
+- [Pages: React SPA](evidence/pages-spa.png)
+- [Actions: Hex Loader](evidence/actions-hexloader.png)
+- [Actions: Arduino Manager](evidence/actions-arduino.png)
+- [Releases: Hex Loader](evidence/releases.png)
+- [GHCR: контейнеры](evidence/ghcr.png)

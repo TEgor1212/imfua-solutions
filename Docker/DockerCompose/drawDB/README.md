@@ -11,3 +11,8 @@
 ## Файлы
 - `commands.sh`
 - [`execution.log`](execution.log)
+
+## 📸 Скриншот результата
+
+![Скриншот результата — drawDB](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/DockerCompose/drawDB/execution.log`).

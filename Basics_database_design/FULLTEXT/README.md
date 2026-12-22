@@ -9,3 +9,8 @@
 
 ## Файлы
 - `run.sh`, `execution.log`, `dump.sql`, `my_actions.log`, `my.cnf`.
+
+## 📸 Скриншот результата
+
+![Скриншот результата — FULLTEXT](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Basics_database_design/FULLTEXT/execution.log`).

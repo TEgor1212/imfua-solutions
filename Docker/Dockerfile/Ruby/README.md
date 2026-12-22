@@ -13,3 +13,8 @@
 - `app.rb`
 - `commands.sh`
 - [`execution.log`](execution.log)
+
+## 📸 Скриншот результата
+
+![Скриншот результата — Ruby](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/Ruby/execution.log`).

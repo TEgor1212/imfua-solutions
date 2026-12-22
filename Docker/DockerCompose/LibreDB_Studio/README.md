@@ -13,3 +13,8 @@
 - `commands.sh`
 - `compose.yaml`
 - [`execution.log`](execution.log)
+
+## 📸 Скриншот результата
+
+![Скриншот результата — LibreDB_Studio](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/DockerCompose/LibreDB_Studio/execution.log`).

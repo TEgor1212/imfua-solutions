@@ -15,3 +15,8 @@
 - `execution.log` — вывод.
 - `dump_before.sql`, `dump_after.sql` — дампы.
 - `my_actions.log` — лог действий.
+
+## 📸 Скриншот результата
+
+![Скриншот результата — Normalization_2](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Basics_database_design/Normalization_2/execution.log`).

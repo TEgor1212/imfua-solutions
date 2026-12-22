@@ -15,3 +15,8 @@
 - `commands.sh`
 - [`execution.log`](execution.log)
 - `requirements.txt`
+
+## 📸 Скриншот результата
+
+![Скриншот результата — Flask_Python_Mini](evidence/screenshot.png)
+> Реальный снимок сервиса в браузере (http://127.0.0.1:18109/).

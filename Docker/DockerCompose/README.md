@@ -27,3 +27,16 @@
 
 ## Примечание
 - Проверка в headless WSL: `docker compose ps`, `curl`, `docker compose logs`, затем `down -v`.
+
+## 📸 Скриншоты (Docker Compose)
+
+- [CloudBeaver (браузер)](CloudBeaver/evidence/screenshot.png)
+- [Homehub (браузер)](Homehub/evidence/screenshot.png)
+- [Joomla (терминал)](Joomla/evidence/screenshot.png)
+- [LibreDB_Studio (терминал)](LibreDB_Studio/evidence/screenshot.png)
+- [PostgreSQL_pgAdmin (браузер)](PostgreSQL_pgAdmin/evidence/screenshot.png)
+- [PostgresSQL (терминал)](PostgresSQL/evidence/screenshot.png)
+- [WordPress (терминал)](WordPress/evidence/screenshot.png)
+- [drawDB (терминал)](drawDB/evidence/screenshot.png)
+- [mySQLphpMyAdmin (браузер)](mySQLphpMyAdmin/evidence/screenshot.png)
+- [videoeditor (терминал)](videoeditor/evidence/screenshot.png)

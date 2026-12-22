@@ -41,3 +41,30 @@
 
 ## Примечание
 - Среда headless WSL: web-проверки через `curl`/логи; GUI/тяжёлые образы могут быть ограничены (см. логи).
+
+## 📸 Скриншоты (ImageLibrary)
+
+- [Adminer (браузер)](Adminer/evidence/screenshot.png)
+- [AltInDocker (терминал)](AltInDocker/evidence/screenshot.png)
+- [Apache (браузер)](Apache/evidence/screenshot.png)
+- [Apache_StaticSite (браузер)](Apache_StaticSite/evidence/screenshot.png)
+- [Doom (терминал)](Doom/evidence/screenshot.png)
+- [HTTPserverFiles (браузер)](HTTPserverFiles/evidence/screenshot.png)
+- [Jira (терминал)](Jira/evidence/screenshot.png)
+- [LibreDB_Studio (браузер)](LibreDB_Studio/evidence/screenshot.png)
+- [Metasploitable2 (терминал)](Metasploitable2/evidence/screenshot.png)
+- [MongoDB (терминал)](MongoDB/evidence/screenshot.png)
+- [MySQL (терминал)](MySQL/evidence/screenshot.png)
+- [Nginx (браузер)](Nginx/evidence/screenshot.png)
+- [NodeJS (терминал)](NodeJS/evidence/screenshot.png)
+- [Ollama (терминал)](Ollama/evidence/screenshot.png)
+- [Portainer (браузер)](Portainer/evidence/screenshot.png)
+- [PostgreSQL (терминал)](PostgreSQL/evidence/screenshot.png)
+- [Python (терминал)](Python/evidence/screenshot.png)
+- [Redis (терминал)](Redis/evidence/screenshot.png)
+- [Squid-proxy (терминал)](Squid-proxy/evidence/screenshot.png)
+- [Ubuntu (терминал)](Ubuntu/evidence/screenshot.png)
+- [WelcomeToDocker (браузер)](WelcomeToDocker/evidence/screenshot.png)
+- [cAdvisor (браузер)](cAdvisor/evidence/screenshot.png)
+- [file-server (браузер)](file-server/evidence/screenshot.png)
+- [speedtest (терминал)](speedtest/evidence/screenshot.png)

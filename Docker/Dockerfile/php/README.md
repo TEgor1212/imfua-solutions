@@ -13,3 +13,8 @@
 - `commands.sh`
 - [`execution.log`](execution.log)
 - `index.php`
+
+## 📸 Скриншот результата
+
+![Скриншот результата — php](evidence/screenshot.png)
+> Реальный снимок вывода команд (`Docker/Dockerfile/php/execution.log`).
